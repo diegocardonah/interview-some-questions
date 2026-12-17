@@ -1,0 +1,4 @@
+useCallback
+
+memoiza la función (su referencia) para mantener identidad estable entre renders. Útil cuando pasas handlers a hijos memoizados o cuando una función es dependencia de un useEffect.
+Trade-off: ambos añaden overhead (memoria y coste de comparación). Úsalos cuando haya un problema medible (re-renders costosos o cálculo caro), no por "comodidad".
